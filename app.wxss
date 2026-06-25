@@ -1,0 +1,32 @@
+page {
+  --paper: #f5efe4;
+  --cream: #fff9f0;
+  --ink: #1f3826;
+  --olive: #5d7751;
+  --moss: #304b38;
+  --sand: #e7dbc9;
+  --clay: #cb7d56;
+  --sun: #f0b75d;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "PingFang SC", "Helvetica Neue", sans-serif;
+}
+
+view,
+text,
+scroll-view,
+button {
+  box-sizing: border-box;
+}
+
+button {
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  background: transparent;
+  border: 0;
+}
+
+button::after {
+  display: none;
+}

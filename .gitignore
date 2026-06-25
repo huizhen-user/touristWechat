@@ -1,0 +1,7 @@
+.agents/
+.tmp_pdf_extract/
+assets/home/
+images/
+project.private.config.json
+raw-image-backups/
+reference/

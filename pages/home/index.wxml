@@ -1,0 +1,86 @@
+<view class="page-shell">
+  <view class="ambient ambient-a"></view>
+  <view class="ambient ambient-b"></view>
+  <view class="ambient ambient-c"></view>
+
+  <view class="page-body" style="padding-top: {{statusBarHeight + 18}}px;">
+    <view class="topbar">
+      <text class="topbar-chip">滇西图文版</text>
+      <text class="topbar-note">银杏 · 松山 · 土陶 · 徒步</text>
+    </view>
+
+    <view class="hero-section">
+      <view class="hero-head">
+        <view class="hero-index-wrap">
+          <text class="hero-icon">🧳</text>
+          <text class="hero-index">#01</text>
+        </view>
+
+        <view class="hero-title-wrap">
+          <text class="hero-title">{{hero.title}}</text>
+          <text class="hero-subtitle">{{hero.subtitle}}</text>
+        </view>
+      </view>
+
+      <view class="hero-photo">
+        <image class="photo-image" src="{{hero.image}}" mode="aspectFill"></image>
+        <view class="photo-shade"></view>
+        <view class="photo-caption">
+          <text class="photo-label">{{hero.photoLabel}}</text>
+          <text class="photo-title">{{hero.photoTitle}}</text>
+        </view>
+      </view>
+
+      <view class="hero-summary">
+        <text class="hero-summary-line">{{hero.note}}</text>
+        <text class="hero-summary-line hero-summary-strong">{{hero.highlight}}</text>
+      </view>
+
+      <view class="hero-route">
+        <text class="hero-route-item" wx:for="{{hero.spots}}" wx:key="*this">{{item}}</text>
+      </view>
+    </view>
+
+    <view class="story-card" wx:for="{{storySections}}" wx:key="no">
+      <view class="story-head">
+        <text class="story-no">#{{item.no}}</text>
+
+        <view class="story-copy">
+          <view class="story-title-row">
+            <text class="story-icon">{{item.icon}}</text>
+            <text class="story-title">{{item.title}}</text>
+          </view>
+          <text class="story-desc">{{item.desc}}</text>
+        </view>
+      </view>
+
+      <view class="media-grid">
+        <view
+          class="media-card {{photo.skin}} {{photo.size}}"
+          wx:for="{{item.photos}}"
+          wx:for-item="photo"
+          wx:key="title"
+        >
+          <image class="photo-image" src="{{photo.image}}" mode="aspectFill"></image>
+          <view class="photo-shade"></view>
+          <view class="photo-caption">
+            <text class="photo-title">{{photo.title}}</text>
+            <text class="photo-note">{{photo.note}}</text>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <view class="closing-card">
+      <view class="closing-copy">
+        <text class="closing-no">#{{closing.no}}</text>
+        <text class="closing-title">{{closing.title}}</text>
+        <text class="closing-desc">{{closing.desc}}</text>
+
+        <view class="closing-tags">
+          <text class="closing-tag" wx:for="{{closing.tags}}" wx:key="*this">{{item}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>
