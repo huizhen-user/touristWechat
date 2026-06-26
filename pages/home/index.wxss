@@ -135,6 +135,27 @@
   color: #173623;
 }
 
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  margin-top: 16rpx;
+}
+
+.hero-meta-chip {
+  margin: 0 0 10rpx 10rpx;
+  padding: 8rpx 14rpx;
+  border-radius: 999rpx;
+  background: #1f6d37;
+  color: #fffef9;
+  font-size: 20rpx;
+}
+
+.hero-meta-chip-soft {
+  background: rgba(31, 109, 55, 0.08);
+  color: #1f6d37;
+}
+
 .hero-photo {
   position: relative;
   box-sizing: border-box;
@@ -180,6 +201,20 @@
   font-size: 22rpx;
 }
 
+.hero-schedule {
+  margin-top: 6rpx;
+  padding-top: 18rpx;
+  border-top: 1rpx solid rgba(36, 58, 44, 0.08);
+}
+
+.hero-schedule-item {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  line-height: 1.6;
+  color: rgba(36, 58, 44, 0.76);
+}
+
 .story-card,
 .closing-card {
   margin-top: 24rpx;
@@ -208,6 +243,17 @@
 .story-copy {
   flex: 1;
   padding-top: 4rpx;
+}
+
+.story-stamp {
+  display: inline-block;
+  margin-bottom: 10rpx;
+  padding: 8rpx 14rpx;
+  border-radius: 999rpx;
+  background: #fff5df;
+  color: #de9f19;
+  font-size: 20rpx;
+  font-weight: 600;
 }
 
 .story-title-row {

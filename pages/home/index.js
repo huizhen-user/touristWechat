@@ -1,9 +1,13 @@
 const hero = {
+  routeId: "TRIP 01",
+  season: "AUTUMN 2026",
+  duration: "3天2晚",
   title: "这次去滇西",
   subtitle: "先把银杏、松山、土陶和瀑布放进首页",
   note: "先看图，再慢慢定路线。",
   highlight: "雪山开场，村落落脚，手作和徒步收尾",
   spots: ["和顺", "银杏村", "松山", "土陶", "徒步"],
+  schedule: ["D1 和顺 / 土陶", "D2 银杏 / 松山", "D3 瀑布 / 火塘"],
   image: "../../assets/home-photos/hero-mountain.jpg",
   photoLabel: "WEST YUNNAN",
   photoTitle: "第一眼滇西"
@@ -13,6 +17,7 @@ const storySections = [
   {
     no: "02",
     icon: "🏔️",
+    stamp: "D1",
     title: "先把大景收进来",
     desc: "雪山、湖面、古镇，开场先看滇西的宽阔。",
     photos: [
@@ -35,6 +40,7 @@ const storySections = [
   {
     no: "03",
     icon: "🏺",
+    stamp: "D1",
     title: "再往村里走",
     desc: "和顺院落、土陶作坊，细节慢慢显出来。",
     photos: [
@@ -57,6 +63,7 @@ const storySections = [
   {
     no: "04",
     icon: "🌿",
+    stamp: "D2",
     title: "把季节也拍进去",
     desc: "雨后能采菌，林间一走就更慢。",
     photos: [
@@ -79,6 +86,7 @@ const storySections = [
   {
     no: "05",
     icon: "🧭",
+    stamp: "D3",
     title: "参考行程里还有这些",
     desc: "银杏村、松山、瀑布、火塘，后半程也很有记忆点。",
     photos: [

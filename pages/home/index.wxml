@@ -5,8 +5,8 @@
 
   <view class="page-body" style="padding-top: {{statusBarHeight + 18}}px;">
     <view class="topbar">
-      <text class="topbar-chip">滇西图文版</text>
-      <text class="topbar-note">银杏 · 松山 · 土陶 · 徒步</text>
+      <text class="topbar-chip">{{hero.season}}</text>
+      <text class="topbar-note">{{hero.routeId}}</text>
     </view>
 
     <view class="hero-section">
@@ -19,6 +19,10 @@
         <view class="hero-title-wrap">
           <text class="hero-title">{{hero.title}}</text>
           <text class="hero-subtitle">{{hero.subtitle}}</text>
+          <view class="hero-meta">
+            <text class="hero-meta-chip">{{hero.duration}}</text>
+            <text class="hero-meta-chip hero-meta-chip-soft">银杏 · 松山 · 土陶 · 徒步</text>
+          </view>
         </view>
       </view>
 
@@ -39,6 +43,10 @@
       <view class="hero-route">
         <text class="hero-route-item" wx:for="{{hero.spots}}" wx:key="*this">{{item}}</text>
       </view>
+
+      <view class="hero-schedule">
+        <text class="hero-schedule-item" wx:for="{{hero.schedule}}" wx:key="*this">{{item}}</text>
+      </view>
     </view>
 
     <view class="story-card" wx:for="{{storySections}}" wx:key="no">
@@ -46,6 +54,7 @@
         <text class="story-no">#{{item.no}}</text>
 
         <view class="story-copy">
+          <text class="story-stamp">{{item.stamp}}</text>
           <view class="story-title-row">
             <text class="story-icon">{{item.icon}}</text>
             <text class="story-title">{{item.title}}</text>
