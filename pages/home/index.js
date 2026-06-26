@@ -1,16 +1,21 @@
 const hero = {
-  routeId: "TRIP 01",
+  routeId: "去山里住几天",
   season: "AUTUMN 2026",
   duration: "3天2晚",
-  title: "这次去滇西",
-  subtitle: "先把银杏、松山、土陶和瀑布放进首页",
-  note: "先看图，再慢慢定路线。",
-  highlight: "雪山开场，村落落脚，手作和徒步收尾",
+  title: "“我们要去哪里？”",
+  subtitle: "去滇西，住进山风、村落和火塘里。",
+  note: "这不是一趟赶路的行程，是给自己留几天，看山、走村、围着火塘慢慢吃饭。",
+  highlight: "在这里，你不是游客，是被山风和灯火等着的归人。",
+  metaLabel: "慢生活 · 村落灯火 · 土陶手作 · 山路徒步",
   spots: ["和顺", "银杏村", "松山", "土陶", "徒步"],
-  schedule: ["D1 和顺 / 土陶", "D2 银杏 / 松山", "D3 瀑布 / 火塘"],
+  schedule: [
+    "D1 住进和顺，去看院落和土陶",
+    "D2 去银杏村和松山，把脚步放慢一点",
+    "D3 顺着瀑布往前走，晚上围着火塘吃饭"
+  ],
   image: "../../assets/home-photos/hero-mountain.jpg",
   photoLabel: "WEST YUNNAN",
-  photoTitle: "第一眼滇西"
+  photoTitle: "天黑以后，村子亮了"
 };
 
 const storySections = [
@@ -18,22 +23,22 @@ const storySections = [
     no: "02",
     icon: "🏔️",
     stamp: "D1",
-    title: "先把大景收进来",
-    desc: "雪山、湖面、古镇，开场先看滇西的宽阔。",
+    title: "先去看山，也去看灯火",
+    desc: "白天看雪山和古镇的开阔，到了傍晚，再看村落一点一点亮起来。",
     photos: [
       {
         skin: "photo-terrace",
         size: "media-major",
         image: "../../assets/home-photos/first.jpg",
-        title: "雪山古镇",
-        note: "屋檐下看远山"
+        title: "远山和屋檐",
+        note: "把脚步先放慢"
       },
       {
         skin: "photo-dinner",
         size: "media-minor",
         image: "../../assets/home-photos/f1.jpg",
-        title: "湖面倒影",
-        note: "安静得很满"
+        title: "湖光落下来",
+        note: "安静得刚刚好"
       }
     ]
   },
@@ -41,22 +46,22 @@ const storySections = [
     no: "03",
     icon: "🏺",
     stamp: "D1",
-    title: "再往村里走",
-    desc: "和顺院落、土陶作坊，细节慢慢显出来。",
+    title: "往村子里走，往生活里走",
+    desc: "和顺的院落、土陶的泥、街巷里的烟火气，都不是摆出来的风景，是正在发生的日常。",
     photos: [
       {
         skin: "photo-craft",
         size: "media-major",
         image: "../../assets/home-photos/memorial-hall.jpg",
-        title: "和顺院墙",
-        note: "拐进去慢逛"
+        title: "和顺的老院墙",
+        note: "拐个弯就是故事"
       },
       {
         skin: "photo-indigo",
         size: "media-minor",
         image: "../../assets/home-photos/ref-pottery.jpg",
-        title: "土陶拉坯",
-        note: "手上都是泥"
+        title: "手上沾点泥",
+        note: "慢慢捏出形状"
       }
     ]
   },
@@ -64,22 +69,22 @@ const storySections = [
     no: "04",
     icon: "🌿",
     stamp: "D2",
-    title: "把季节也拍进去",
-    desc: "雨后能采菌，林间一走就更慢。",
+    title: "把季节也带进路上",
+    desc: "雨后去采菌，林间看落叶，山里的时间不是按钟表走，是按风和光在变。",
     photos: [
       {
         skin: "photo-terrace",
         size: "media-major",
         image: "../../assets/home-photos/pickup-mushroom.jpg",
-        title: "雨后采菌",
-        note: "蹲下来看看"
+        title: "雨后上山",
+        note: "弯下腰就有惊喜"
       },
       {
         skin: "photo-dinner",
         size: "media-minor",
         image: "../../assets/home-photos/leaves.jpg",
-        title: "林间落叶",
-        note: "走得更慢"
+        title: "林间的秋意",
+        note: "走着走着就慢了"
       }
     ]
   },
@@ -87,36 +92,36 @@ const storySections = [
     no: "05",
     icon: "🧭",
     stamp: "D3",
-    title: "参考行程里还有这些",
-    desc: "银杏村、松山、瀑布、火塘，后半程也很有记忆点。",
+    title: "后半程，会更舍不得走",
+    desc: "银杏村的金黄、松山的沉静、瀑布边的水声、火塘旁的热气，会把这趟滇西留得很久。",
     photos: [
       {
         skin: "photo-ginkgo",
         size: "media-half",
         image: "../../assets/home-photos/ref-ginkgo.jpg",
-        title: "银杏村",
-        note: "一地金黄"
+        title: "银杏落满地",
+        note: "像进了秋天里"
       },
       {
         skin: "photo-stone",
         size: "media-half",
         image: "../../assets/home-photos/ref-songshan.jpg",
-        title: "松山记忆",
-        note: "多看一会儿"
+        title: "松山的风很静",
+        note: "适合多停一会儿"
       },
       {
         skin: "photo-waterfall",
         size: "media-half",
         image: "../../assets/home-photos/ref-waterfall.jpg",
-        title: "瀑布徒步",
-        note: "沿水而上"
+        title: "沿着水声往前",
+        note: "脚步会自己慢下来"
       },
       {
         skin: "photo-fire",
         size: "media-half",
         image: "../../assets/home-photos/ref-fire.jpg",
-        title: "火塘夜食",
-        note: "晚上最热闹"
+        title: "晚上围火塘吃饭",
+        note: "一坐下就不想起身"
       }
     ]
   }
@@ -124,9 +129,9 @@ const storySections = [
 
 const closing = {
   no: "06",
-  title: "这一页先定气质，再去排路线。",
-  desc: "如果继续往下做，就把银杏、土陶、松山、徒步分别展开。",
-  tags: ["和顺", "银杏村", "土陶体验", "徒步线"]
+  title: "做几天山里人，把日子过慢一点。",
+  desc: "如果继续往下翻，就把银杏、土陶、松山和徒步一段段展开，给自己和家人放个假，去感受山里的三餐四季。",
+  tags: ["慢生活", "村落灯火", "土陶手作", "山路徒步"]
 };
 
 Page({

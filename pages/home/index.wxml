@@ -21,7 +21,7 @@
           <text class="hero-subtitle">{{hero.subtitle}}</text>
           <view class="hero-meta">
             <text class="hero-meta-chip">{{hero.duration}}</text>
-            <text class="hero-meta-chip hero-meta-chip-soft">银杏 · 松山 · 土陶 · 徒步</text>
+            <text class="hero-meta-chip hero-meta-chip-soft">{{hero.metaLabel}}</text>
           </view>
         </view>
       </view>
