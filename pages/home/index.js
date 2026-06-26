@@ -141,7 +141,7 @@ const closing = {
   contact: {
     title: "微信咨询",
     note: "扫码告诉我们你的出行时间、同行人群和偏好，我们来帮你细化这趟山里的慢旅行。",
-    qrImage: "",
+    qrImage: "../../assets/contact/wechat-qr.png",
     qrLabel: "微信联系二维码",
     wechatId: "",
     helper: "支持定制时间、住宿、手作体验与徒步强度"
