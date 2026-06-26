@@ -90,6 +90,38 @@
           <text class="closing-tag" wx:for="{{closing.tags}}" wx:key="*this">{{item}}</text>
         </view>
       </view>
+
+      <view class="closing-custom">
+        <view class="custom-copy">
+          <text class="custom-badge">{{closing.custom.badge}}</text>
+          <text class="custom-title">{{closing.custom.title}}</text>
+          <text class="custom-desc">{{closing.custom.desc}}</text>
+
+          <view class="custom-points">
+            <text class="custom-point" wx:for="{{closing.custom.items}}" wx:key="*this">{{item}}</text>
+          </view>
+        </view>
+
+        <view class="contact-panel">
+          <text class="contact-title">{{closing.contact.title}}</text>
+          <text class="contact-note">{{closing.contact.note}}</text>
+
+          <image
+            wx:if="{{closing.contact.qrImage}}"
+            class="contact-qr"
+            src="{{closing.contact.qrImage}}"
+            mode="aspectFit"
+          ></image>
+
+          <view wx:else class="contact-qr contact-qr-placeholder">
+            <view class="contact-qr-core"></view>
+            <text class="contact-qr-label">{{closing.contact.qrLabel}}</text>
+          </view>
+
+          <text wx:if="{{closing.contact.wechatId}}" class="contact-wechat">微信号：{{closing.contact.wechatId}}</text>
+          <text class="contact-helper">{{closing.contact.helper}}</text>
+        </view>
+      </view>
     </view>
   </view>
 </view>
